@@ -6,6 +6,8 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/md8-habibullah/top-github-repos-list)](https://github.com/md8-habibullah/top-github-repos-list/commits/main)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
 
+**English** | [中文](./guide.zh.md)
+
 > **The ultimate curated collection of 280+ high-impact open-source repositories for AI/LLM, Web Dev, DevOps, Cloud Native, and Security. Updated for 2026.**
 
 > **A curated, categorized, and regularly updated list of must-see open source repositories for developers, students, and tech enthusiasts.**
